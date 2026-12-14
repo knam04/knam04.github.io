@@ -302,6 +302,13 @@ li a:hover:is(.active) {
     font-size: 10px;
   }
 }
+
+/* ============================================================
+   PROJECT PAGE ADDITIONS
+   Paste this at the bottom of style.css (above the media query
+   block, or add the mobile rules into your existing @media).
+   ============================================================ */
+
 .project-page{
   width: 100%;
   max-width: 800px;
@@ -370,6 +377,7 @@ li a:hover:is(.active) {
   margin: 0 0 12px;
 }
 .project-section ul{
+  /* undo the nav-bar ul styling, which targets every <ul> */
   display: block;
   width: auto;
   background: none;
@@ -414,9 +422,10 @@ li a:hover:is(.active) {
 }
 
 /* Tool / method tags */
-.tag-list{
+.project-section ul.tag-list{
   display: flex;
   flex-wrap: wrap;
+  align-items: flex-start;
   gap: 8px;
   padding: 0;
   margin: 0 0 14px;
@@ -424,14 +433,16 @@ li a:hover:is(.active) {
   background: none;
   box-shadow: none;
 }
-.tag-list li{
+.project-section ul.tag-list li{
   font-family: 'Nunito', sans-serif;
   font-size: 13px;
   font-weight: 700;
+  line-height: 20px;
   color: #fffed6;
   background-color: #375C3B;
   border-radius: 8px;
   padding: 4px 10px;
+  list-style: none;
 }
 
 /* Links row at the bottom of a project page */
