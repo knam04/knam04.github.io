@@ -302,3 +302,174 @@ li a:hover:is(.active) {
     font-size: 10px;
   }
 }
+.project-page{
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Quick facts row under the title: role, timeframe, type, etc. */
+.project-meta{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 14px;
+  margin: 0 0 40px;
+  padding: 0;
+  list-style: none;
+  background: none;
+  box-shadow: none;
+}
+.project-meta li{
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  color: #37231F;
+  background-color: #fff9f9;
+  border: 3px solid #6ba87e;
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+.project-meta strong{
+  color: #375C3B;
+}
+
+/* Each content block (Overview, Visuals, Tech, Takeaways) */
+.project-section{
+  background-color: #fff9f9;
+  border: 4px solid #6ba87e;
+  border-radius: 18px;
+  padding: 22px 24px;
+  margin-bottom: 30px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 14px rgba(55, 35, 31, 0.08);
+}
+.project-section h2{
+  font-family: 'Press Start 2P', cursive;
+  font-size: 16px;
+  line-height: 24px;
+  color: #375C3B;
+  margin: 0 0 16px;
+}
+.project-section h3{
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: #375C3B;
+  margin: 18px 0 4px;
+}
+.project-section p,
+.project-section li{
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  line-height: 24px;
+  color: #37231F;
+}
+.project-section p{
+  margin: 0 0 12px;
+}
+.project-section ul{
+  display: block;
+  width: auto;
+  background: none;
+  box-shadow: none;
+  list-style: disc;
+  padding-left: 22px;
+  margin: 0;
+}
+
+/* Images and video: 1 to 3 items, wrap nicely on mobile */
+.project-media{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+.project-media figure{
+  margin: 0;
+}
+.project-media img,
+.project-media video,
+.project-media iframe{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(55, 35, 31, 0.12);
+  border: 0;
+}
+.project-media iframe{
+  aspect-ratio: 16 / 9;
+}
+.project-media figcaption{
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  line-height: 19px;
+  color: #37231F;
+  margin-top: 8px;
+}
+/* Use on a figure that should take the full row (e.g. a demo video) */
+.project-media .wide{
+  grid-column: 1 / -1;
+}
+
+/* Tool / method tags */
+.tag-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 14px;
+  list-style: none;
+  background: none;
+  box-shadow: none;
+}
+.tag-list li{
+  font-family: 'Nunito', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fffed6;
+  background-color: #375C3B;
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+/* Links row at the bottom of a project page */
+.project-links{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0 20px;
+}
+.project-links a{
+  font-size: 12px;
+  line-height: 20px;
+  text-decoration: none;
+  color: #375C3B;
+  border: 3px solid #6ba87e;
+  border-radius: 10px;
+  background-color: #fff9f9;
+  padding: 12px 16px;
+}
+.project-links a:hover{
+  color: #fffed6;
+  background-color: #375C3B;
+  border-color: #375C3B;
+}
+.project-links a.back{
+  border-style: dashed;
+}
+
+@media (max-width: 600px) {
+  .project-section{
+    padding: 18px 16px;
+  }
+  .project-section h2{
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .project-links a{
+    font-size: 10px;
+  }
+}
