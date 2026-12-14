@@ -484,3 +484,110 @@ li a:hover:is(.active) {
     font-size: 10px;
   }
 }
+
+
+.photo-strip{
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  padding: 24px 20px 18px;
+  margin: 0;
+  box-sizing: border-box;
+  /* Firefox scrollbar */
+  scrollbar-color: #6ba87e transparent;
+  scrollbar-width: thin;
+}
+/* Chrome / Safari / Edge scrollbar */
+.photo-strip::-webkit-scrollbar{
+  height: 10px;
+}
+.photo-strip::-webkit-scrollbar-track{
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+}
+.photo-strip::-webkit-scrollbar-thumb{
+  background: #6ba87e;
+  border-radius: 999px;
+}
+.photo-strip::-webkit-scrollbar-thumb:hover{
+  background: #375C3B;
+}
+
+.photo-item{
+  position: relative;
+  flex: 0 0 auto;
+  width: 260px;
+  height: 320px;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 4px solid #6ba87e;
+  background-color: #fff9f9;
+  box-shadow: 0 6px 18px rgba(55, 35, 31, 0.12);
+  scroll-snap-align: center;
+  cursor: default;
+}
+.photo-item img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+/* The caption sits over the bottom of the photo and fades in */
+.photo-item figcaption{
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 40px 14px 14px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #fffed6;
+  background: linear-gradient(to top, rgba(37, 60, 40, 0.92), rgba(37, 60, 40, 0));
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+
+/* Show on mouse hover AND keyboard focus (items have tabindex="0") */
+.photo-item:hover figcaption,
+.photo-item:focus-visible figcaption,
+.photo-item:focus-within figcaption{
+  opacity: 1;
+  transform: translateY(0);
+}
+.photo-item:hover img,
+.photo-item:focus-visible img{
+  transform: scale(1.04);
+}
+.photo-item:focus-visible{
+  outline: 3px solid #375C3B;
+  outline-offset: 3px;
+}
+
+/* Touch screens can't hover, so keep the captions visible there */
+@media (hover: none) {
+  .photo-item figcaption{
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .photo-item{
+    width: 210px;
+    height: 270px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-item img,
+  .photo-item figcaption{
+    transition: none;
+  }
+}
