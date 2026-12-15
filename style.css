@@ -485,9 +485,16 @@ li a:hover:is(.active) {
   }
 }
 
+/* ============================================================
+   ABOUT PAGE PHOTO GALLERY
+   Paste at the bottom of style.css (before the mobile @media block
+   is fine, or after, since the mobile rules here are self-contained).
+   ============================================================ */
 
 .photo-strip{
+  --photo-h: 320px;            /* change this one number to resize the whole strip */
   display: flex;
+  align-items: flex-start;
   gap: 16px;
   overflow-x: auto;
   scroll-snap-type: x proximity;
@@ -518,8 +525,8 @@ li a:hover:is(.active) {
 .photo-item{
   position: relative;
   flex: 0 0 auto;
-  width: 260px;
-  height: 320px;
+  width: auto;                 /* width follows the photo's shape */
+  height: var(--photo-h);
   margin: 0;
   overflow: hidden;
   border-radius: 16px;
@@ -530,9 +537,9 @@ li a:hover:is(.active) {
   cursor: default;
 }
 .photo-item img{
-  width: 100%;
   height: 100%;
-  object-fit: cover;
+  width: auto;                 /* keeps the full photo, no cropping */
+  max-width: none;
   display: block;
   transition: transform 0.35s ease;
 }
@@ -579,9 +586,8 @@ li a:hover:is(.active) {
 }
 
 @media (max-width: 600px) {
-  .photo-item{
-    width: 210px;
-    height: 270px;
+  .photo-strip{
+    --photo-h: 260px;
   }
 }
 
@@ -589,15 +595,6 @@ li a:hover:is(.active) {
   .photo-item img,
   .photo-item figcaption{
     transition: none;
-  }
-}
-html{
-  scroll-behavior: smooth;
-  scroll-padding-top: 70px;
-}
-@media (prefers-reduced-motion: reduce) {
-  html{
-    scroll-behavior: auto;
   }
 }
 
