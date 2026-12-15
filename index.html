@@ -1,42 +1,196 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <title>Kaz N</title>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- link the webpage's stylesheet -->
+
     <link rel="stylesheet" href="/style.css" />
-    <!-- link the webpage's JavaScript file -->
-    <script src="/script.js" defer></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Press+Start+2P&display=swap" rel="stylesheet">
   </head>
-  <nav>
-    <ul>
-      <li>
-        <a class="active" href="index.html">Home</a>
-      </li>
-      <li>
-        <a href="about.html">About</a>
-      </li>
-      <li>
-        <a href="portfolio.html">Portfolio</a>
-      </li>
-    </ul>
-  </nav>
 
   <body>
-    <div class="container">
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===================== HOME ===================== -->
+    <section id="home" class="container page-section">
       <div class="home">
-        <a href="about.html" style="text-decoration:none"><h1 class="h1Home">Hello! Kaz here.</h1></a>
+        <a href="#about" style="text-decoration:none"><h1 class="h1Home">Hello! Kaz here.</h1></a>
         <h2 class="h2Home">I'm a current senior at Rice University majoring in computer science and minoring in sociology.</h2>
       </div>
       <div class="hero-photo-wrap">
         <img id="pfp" src="assets/main.jpeg" alt="A photo of Kaz">
         <img class="avatar-badge" src="assets/pfp.png" alt="An illustrated avatar of Kaz with a frog on their head">
       </div>
-    </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="page-section">
+
+      <!-- Scrollable photo gallery: copy a <figure> to add a photo -->
+      <div class="photo-strip" role="region" aria-label="Photo gallery">
+        <figure class="photo-item" tabindex="0">
+          <img src="assets/gallery/photo1.jpg" alt="Describe photo 1" loading="lazy">
+          <figcaption>Caption for photo 1</figcaption>
+        </figure>
+        <figure class="photo-item" tabindex="0">
+          <img src="assets/gallery/photo2.jpg" alt="Describe photo 2" loading="lazy">
+          <figcaption>Caption for photo 2</figcaption>
+        </figure>
+        <figure class="photo-item" tabindex="0">
+          <img src="assets/gallery/photo3.jpg" alt="Describe photo 3" loading="lazy">
+          <figcaption>Caption for photo 3</figcaption>
+        </figure>
+        <figure class="photo-item" tabindex="0">
+          <img src="assets/gallery/photo4.jpg" alt="Describe photo 4" loading="lazy">
+          <figcaption>Caption for photo 4</figcaption>
+        </figure>
+        <figure class="photo-item" tabindex="0">
+          <img src="assets/gallery/photo5.jpg" alt="Describe photo 5" loading="lazy">
+          <figcaption>Caption for photo 5</figcaption>
+        </figure>
+        <figure class="photo-item" tabindex="0">
+          <img src="assets/gallery/photo6.jpg" alt="Describe photo 6" loading="lazy">
+          <figcaption>Caption for photo 6</figcaption>
+        </figure>
+      </div>
+
+      <h1 class="title">About Me</h1>
+      <div class="about-container">
+        <img id="me" src="assets/me.JPG" width="350" alt="A photo of Kaz">
+
+        <p id="bio">
+          Hi! My name is Kaz Nam and I am a senior at the Rice University, studying computer science and sociology. I'm originally from
+          New Jersey.
+          <br><br>
+          My main research interests are in human-computer interaction (HCI) and information science. I'm interested
+          in how platform design affects user behavior. I'm also interested in how a user's perception of an algorithm affects how
+          they interact with it. I've worked on multiple projects touching on these interests that use both quantitative and
+          qualitative methods at various institutions. So far, I've conducted research with professors at Lehigh University, Rice University,
+          CUNY Hunter, and (most recently) University of Washington. I've also presented at CHI and HRI!
+          <br><br>
+          On campus, I'm involved in design and leadership clubs. I'm currently a studio lead for Rice Design for America, where I work to connect
+          local organizations with teams of students interested in learning and applying human-centered design. I have also served as
+          the Community Facilitator Co-coordinator at Rice, a group that serves as liaisons between the Office of DEI and the student body.
+          Non-research interests include reading, cafe hopping, and jewelry making.
+          <br><br>
+          To contact me, my email is kn36 (at) rice (dot) edu!
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="portfolio" class="w3-container page-section">
+      <header>Portfolio</header>
+      <div class="gallery">
+
+        <a class="project-card" href="project-html/hunter.html">
+          <img class="project-preview" src="assets/projects/hunter.png" alt="Not the Intended User project preview">
+          <div class="project-text">
+            <h3 class="project-title">Not the Intended User</h3>
+            <p class="project-description">A mixed-methods study of how queer people envision affirming, trustworthy robot companions, published at HRI '26.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="project-html/memstep.html">
+          <img class="project-preview" src="assets/projects/memstep.png" alt="MemStep project preview">
+          <div class="project-text">
+            <h3 class="project-title">MemStep</h3>
+            <p class="project-description">Web-based courseware designed to teach students about the run-time layout of memory in Java.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="project-html/reverseengineer.html">
+          <img class="project-preview" src="assets/projects/reverseengineer.png" alt="Reverse Engineering Home Care Apps project preview">
+          <div class="project-text">
+            <h3 class="project-title">Reverse Engineering as a Component of Digital Ethnography</h3>
+            <p class="project-description">Ethnographic studies of online labor platforms rarely involve analysis of proprietary platform code.
+              This poster proposes reverse engineering of mobile apps as a way to circumvent access barriers and provide digital ethnographers
+              additional material to study...</p>
+          </div>
+        </a>
+
+        <!-- More projects (uncomment as you finish their pages):
+        <a class="project-card" href="project-html/feat.html">
+          <img class="project-preview" src="assets/projects/proj3.png" alt="FEAT project preview">
+          <div class="project-text">
+            <h3 class="project-title">FEAT</h3>
+            <p class="project-description">A short description of the FEAT project goes here.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="project-html/lambda.html">
+          <img class="project-preview" src="assets/projects/proj4.png" alt="Lambda Lab project preview">
+          <div class="project-text">
+            <h3 class="project-title">Lambda Lab</h3>
+            <p class="project-description">A short description of the Lambda Lab project goes here.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="project-html/fsm.html">
+          <img class="project-preview" src="assets/projects/proj6.png" alt="Finite State Machine project preview">
+          <div class="project-text">
+            <h3 class="project-title">Finite State Machine</h3>
+            <p class="project-description">A short description of the Finite State Machine project goes here.</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="project-html/fglc.html">
+          <img class="project-preview" src="assets/projects/proj7.png" alt="FGLC Website project preview">
+          <div class="project-text">
+            <h3 class="project-title">FGLC Website</h3>
+            <p class="project-description">A short description of the FGLC Website project goes here.</p>
+          </div>
+        </a>
+        -->
+      </div>
+    </section>
+
+    <!-- Highlights the nav link for whichever section is on screen -->
+    <script>
+      (function () {
+        var links = document.querySelectorAll('nav a[href^="#"]');
+        var sections = [];
+        links.forEach(function (link) {
+          var section = document.querySelector(link.getAttribute('href'));
+          if (section) sections.push({ link: link, section: section });
+        });
+
+        function setActive(activeLink) {
+          links.forEach(function (l) {
+            l.classList.toggle('active', l === activeLink);
+          });
+        }
+
+        function update() {
+          // The active section is the last one whose top has passed the
+          // line 35% down the viewport.
+          var line = window.innerHeight * 0.35;
+          var current = sections[0];
+          sections.forEach(function (s) {
+            if (s.section.getBoundingClientRect().top <= line) current = s;
+          });
+          // At the very bottom of the page, always highlight the last section
+          if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) {
+            current = sections[sections.length - 1];
+          }
+          if (current) setActive(current.link);
+        }
+
+        window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update);
+        update();
+      })();
+    </script>
   </body>
 </html>
