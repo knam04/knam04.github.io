@@ -245,7 +245,7 @@ li a:hover:is(.active) {
   min-width: 0;
 }
 #bio{
-  width: 100%;
+  /* width: 100%;
   max-width: 600px;
   flex: 2 1 400px;
   min-width: 0;
@@ -255,9 +255,9 @@ li a:hover:is(.active) {
   padding: 18px;
   border-radius: 14px;
   background-color: #fff9f9;
-  box-shadow: 0 4px 14px rgba(55, 35, 31, 0.08);
+  box-shadow: 0 4px 14px rgba(55, 35, 31, 0.08); */
   font-family: "Nunito", sans-serif;
-  box-sizing: border-box;
+  /* box-sizing: border-box; */
 }
 
 /* UNUSED ON CURRENT PAGES BUT KEPT RESPONSIVE IN CASE YOU REUSE THEM */
