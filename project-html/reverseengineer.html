@@ -1,61 +1,168 @@
- <!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
-    
-    <title>Kaz N</title>
+    <title>Reverse Engineering as a Component of Digital Ethnography | Kaz N</title>
     <meta charset="utf-8" />
-	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-	  <!-- link the webpage's stylesheet -->
-	  <link rel="stylesheet" href="/style.css" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Press+Start+2P&display=swap" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-    
-	  <!-- link the webpage's JavaScript file -->
-	  <script src="/script.js" defer></script>
-
+    <script src="/script.js" defer></script>
   </head>
-  <nav>
-    <ul>
-      <li>
-        <a href="../index.html">Home</a>
-      </li>
-      <li>
-        <a href="../about.html">About</a>
-      </li>
-      <li>
-        <a class="active" href="../portfolio.html">Portfolio</a>
-      </li>
 
-    </ul>
-  </nav>
-  
   <body>
-    <div class= w3-container>
-    <header style = text-align:center>Reverse Engineering as a Component of Digital Ethnography</header>
-      <div class = container1>
+    <nav>
+      <ul>
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a class="active" href="../index.html#portfolio">Portfolio</a></li>
+      </ul>
+    </nav>
 
-        <img class = mainImg src="../assets/projects/reverseengineer.png" alt = "to be added">
-    <p class = description>Ethnographic studies of online labor platforms rarely involve analysis of proprietary platform code. 
-      This poster proposes reverse engineering of mobile apps as a way to circumvent access barriers and provide digital 
-      ethnographers additional material to study. We applied this reverse engineering method to the home care platform Honor to 
-      study how the platform organizes labor and disciplines workers. Simultaneously, we conducted a discourse analysis of 
-      digital documents (webpages, blog posts, and videos) published by Honor. The combination of these methods produced greater 
-      insights than either method on its own. We found that workers’ autonomy to set preferences and control their schedules is 
-      limited by both algorithmic opacity and social norms, and that gamification of labor is framed as “career growth.” The 
-      findings in this poster demonstrate how studying reverse-engineered code alongside other, traditional sources of 
-      ethnographic data can strengthen claims about platformic management when studying online labor platforms.</p>
+    <div class="w3-container">
+      <header>Reverse Engineering as a Component of Digital Ethnography</header>
 
-      </div>
+      <main class="project-page">
 
-      <a href="https://dl.acm.org/doi/full/10.1145/3772363.3798848">Read the poster here!</a>
+        <!-- Quick facts: delete any you don't need -->
+        <ul class="project-meta">
+          <li><strong>Role:</strong> Undergraduate Researcher</li>
+          <li><strong>When:</strong> Summer 2024</li>
+          <li><strong>Type:</strong> Research</li>
+          <li><strong>Advisor:</strong> Dr. Rosemary Steup</li>
+        </ul>
+
+        <!-- 1. IDEA, ROLE, MOTIVATION -->
+        <section class="project-section">
+          <h2>The Idea</h2>
+          <p>
+            Ethnographic studies of online labor platforms rarely involve analysis of proprietary platform code. 
+            This poster proposes reverse engineering of mobile apps as a way to circumvent access barriers and provide digital 
+            ethnographers additional material to study. We applied this reverse engineering method to the home care platform Honor to 
+            study how the platform organizes labor and disciplines workers.
+          </p>
+
+          <h3>My role</h3>
+          <p>
+            I did the reverse engineering. I looked at three home care apps (Honor, CareLinx, and CareConnect), decompiled them, and 
+            read the code. Honor was the only one we could read clearly, so we focused on it. I found API calls, mapped how 
+            scheduling and work preferences were built, and documented what I found. Dr. Steup led the discourse analysis of Honor's 
+            public documents, and we compared notes as we went. I co-wrote the extended abstract and designed the poster. 
+          </p>
+
+          <h3>Why?</h3>
+          <p>
+            I wanted to understand how platforms manage workers, and how the design of an algorithm shapes the way workers use an 
+            app. Home care is hard to study from the inside, since you can't just sign up as a care worker and see how the platform 
+            treats you. Reverse engineering gave us a way to see the system without that access.
+          </p>
+        </section>
+
+        <!-- 2. KEY VISUALS (1 to 3 items) -->
+        <section class="project-section">
+          <h2>Visuals</h2>
+          <div class="project-media">
+
+            <!-- Image -->
+            <figure>
+              <img src="../assets/projects/reverseengineer.png" alt="Research poster: Reverse Engineering as a Component of Digital Ethnography">
+              <figcaption>The poster, showing how reverse engineering and discourse analysis worked together on Honor.</figcaption>
+            </figure>
+
+            <!-- Image -->
+            <!-- <figure>
+              <img src="../assets/projects/IMAGE2.png" alt="Describe what the image shows">
+              <figcaption>Caption.</figcaption>
+            </figure> -->
+
+            <!-- OPTION A: video file you host yourself (keep it short, under ~20 MB) -->
+            <!--
+            <figure class="wide">
+              <video controls preload="metadata" poster="../assets/projects/demo-poster.png">
+                <source src="../assets/projects/demo.mp4" type="video/mp4">
+                Your browser doesn't support embedded video.
+              </video>
+              <figcaption>30-second demo of the tool.</figcaption>
+            </figure>
+            -->
+
+            <!-- OPTION B: YouTube / Vimeo embed (easier on file size) -->
+            <!--
+            <figure class="wide">
+              <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Project demo"
+                      allowfullscreen loading="lazy"></iframe>
+              <figcaption>Demo walkthrough.</figcaption>
+            </figure>
+            -->
+
+          </div>
+        </section>
+
+        <!-- 3. TECHNICAL SUMMARY -->
+        <section class="project-section">
+          <h2>How It Works</h2>
+
+          <ul class="tag-list">
+            <li>Reverse engineering</li>
+            <li>Android (APK)</li>
+            <li>Java decompiler</li>
+            <li>IntelliJ</li>
+            <li>Discourse analysis</li>
+            <li>Digital ethnography</li>
+          </ul>
+
+          <p>
+            Android apps can be decompiled back into readable Java code. We combined that with a discourse analysis
+            of Honor's own publications, and each method helped guide the other.
+          </p>
+          <ul>
+            <li><strong>Getting the code:</strong> I downloaded the apps' APK files from the Google Play store and ran them through
+                an online Java decompiler. Two of the three apps had obfuscation that made the logic unreadable, so we chose Honor
+                Care Pro as the most accessible.</li>
+            <li><strong>Finding what matters:</strong> only employees can use the app, so we couldn't click through the interface.
+                Instead we used terms from Honor's videos and blog posts to search the code, and the app's
+                <code>strings.xml</code> and manifest files, for classes related to scheduling and labor tracking.</li>
+            <li><strong>Following the data:</strong> SQL queries in the code showed where the app stores data. In IntelliJ I used
+                "Find Usages" to trace data forward to the screen and backward to where it came from.</li>
+            <li><strong>Mapping the structure:</strong> decompiling removes the developers' comments, so I annotated key classes
+                (like <code>JobOffer</code>) in a shared document and built a map of how they relate to each other.</li>
+            <li><strong>Knowing the limits:</strong> I identified the app's Model-View-ViewModel structure and its use of Apache Thrift.
+                These showed which logic ran on the phone and which ran on Honor's servers, which we couldn't see.</li>
+            <li><strong>Discourse analysis:</strong> Dr. Steup analyzed 58 videos, 35 blog posts, and 19 web pages published by Honor
+                and its client-facing brand, Home Instead.</li>
+          </ul>
+        </section>
+
+        <!-- 4. WHAT I LEARNED / ACHIEVED -->
+        <section class="project-section">
+          <h2>Outcome &amp; Takeaways</h2>
+          <p>
+            Our extended abstract was published at the 2026 CHI Conference on Human Factors in Computing
+            Systems in Barcelona. The two methods worked better together than either did alone. We found that
+            Honor's workers can set scheduling preferences in the app, but those preferences don't bind the
+            platform, and the app's wording nudges workers to accept extra shifts. We also found that
+            Honor describes its tier system as "career growth," while the code shows it tracks metrics such as timeliness
+            and app usage that mostly measure how well workers meet the company's expectations.
+          </p>
+          <p>
+            Neither of us had Android development experience, yet we still found meaningful information. As my first formal 
+            research experience, I learned valuable skills for the research process (literature reviews, organizing and communicating
+            findings, and writing papers).
+          </p>
+        </section>
+
+        <!-- LINKS -->
+        <div class="project-links">
+          <a target="_blank" rel="noopener noreferrer" href="https://dl.acm.org/doi/full/10.1145/3772363.3798848">Read the poster</a>
+          <a class="back" href="../index.html#portfolio">Back to portfolio</a>
+        </div>
+
+      </main>
     </div>
+    <script src="lightbox.js"></script>
   </body>
 </html>

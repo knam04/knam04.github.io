@@ -1,52 +1,151 @@
- <!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
-    
-    <title>Kaz N</title>
+    <title>Memstep | Kaz N</title>
     <meta charset="utf-8" />
-	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-	  <!-- link the webpage's stylesheet -->
-	  <link rel="stylesheet" href="/style.css" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Press+Start+2P&display=swap" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-    
-	  <!-- link the webpage's JavaScript file -->
-	  <script src="/script.js" defer></script>
-
+    <script src="/script.js" defer></script>
   </head>
-  <nav>
-    <ul>
-      <li>
-        <a href="../index.html">Home</a>
-      </li>
-      <li>
-        <a href="../about.html">About</a>
-      </li>
-      <li>
-        <a class="active" href="../portfolio.html">Portfolio</a>
-      </li>
 
-    </ul>
-  </nav>
-  
   <body>
-    <div class= w3-container>
-    <header style = text-align:center>Memstep </header>
-      <div class = container1>
-         <img class = mainImg src="../assets/projects/memstep.png" alt = "to be added">
-          <p class = description> Web-based courseware designed to teach students about the run-time layout of memory in Java.
+    <nav>
+      <ul>
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a class="active" href="../index.html#portfolio">Portfolio</a></li>
+      </ul>
+    </nav>
+
+    <div class="w3-container">
+      <header>Memstep Instructor Interface</header>
+
+      <main class="project-page">
+
+        <!-- Quick facts: delete any you don't need -->
+        <ul class="project-meta">
+          <li><strong>Role:</strong> Front-end Developer</li>
+          <li><strong>When:</strong> Fall 2024</li>
+          <li><strong>Type:</strong> Software Design/Development</li>
+          <li><strong>Advisor:</strong> Dr. Rebecca Schreib</li>
+        </ul>
+
+        <!-- 1. IDEA, ROLE, MOTIVATION -->
+        <section class="project-section">
+          <h2>The Idea</h2>
+          <p>
+            Memstep is a web-based courseware designed to teach students about the run-time layout of memory in Java. 
+            Dr. Schreib wanted to extend this tool so other universities could use it.
           </p>
-      </div>
-      
-      <a href = "https://tools.owltest.org/memstep-gc/">Check out the tool here!</a>
+
+          <h3>My role</h3>
+          <p>
+            Originally, the instructor tool was a command-line interface tool. I designed and developed the front-end of 
+            a tool that instructors could use to manage a class within the tool. I worked with Dr. Rebecca Schreib and
+            another undergraduate student who developed the back-end of the tool.
+          </p>
+
+          <h3>Why?</h3>
+          <p>
+            Memstep was a tool I used in my introduction to program design class and it helped me understand memory allocation
+            in Java better than reading from a textbook. I wanted to make computer science education more accessible to everyone.
+          </p>
+        </section>
+
+        <!-- 2. KEY VISUALS (1 to 3 items) -->
+        <section class="project-section">
+          <h2>Visuals</h2>
+          <div class="project-media">
+
+            <!-- Image -->
+            <figure>
+              <img src="../assets/projects/memstepInstructor.png" alt="view/modify page of Memstep instructor interface">
+              <figcaption>The view/modify exercise page of the instructor interface. Instructors can view the exercises saved
+                in the database and edit the exercise, if needed. </figcaption>
+            </figure>
+
+            <!-- Image -->
+            <figure>
+              <img src="../assets/projects/memstepPlanning.png" alt="planning sketches of Memstep instructor interface">
+              <figcaption>Planning documents for the creating a new assignment page.</figcaption>
+            </figure>
+
+            <!-- OPTION A: video file you host yourself (keep it short, under ~20 MB) -->
+            <!--
+            <figure class="wide">
+              <video controls preload="metadata" poster="../assets/projects/demo-poster.png">
+                <source src="../assets/projects/demo.mp4" type="video/mp4">
+                Your browser doesn't support embedded video.
+              </video>
+              <figcaption>30-second demo of the tool.</figcaption>
+            </figure>
+            -->
+
+            <!-- OPTION B: YouTube / Vimeo embed (easier on file size) -->
+            <!--
+            <figure class="wide">
+              <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Project demo"
+                      allowfullscreen loading="lazy"></iframe>
+              <figcaption>Demo walkthrough.</figcaption>
+            </figure>
+            -->
+
+          </div>
+        </section>
+
+        <!-- 3. TECHNICAL SUMMARY -->
+        <section class="project-section">
+          <h2>How It Works</h2>
+
+          <ul class="tag-list">
+            <li>Java</li>
+            <li>Computer Science Education</li>
+            <li>HTML/CSS/JS</li>
+          </ul>
+
+          <ul>
+            <li><strong>Create exercise:</strong> a form where instructors write a new exercise by submitting code, 
+              settings (such as object alignment size), and exercise name. The tool generates an answer based on the 
+              submitted code. The exercise is saved to the database through the back end.</li>
+            <li><strong>Create assignment:</strong> a form where instructors create an assignment by submitting a name, 
+              entering a point value, entering a deadline, and selecting exercises to include from existing exercises in
+              the database. The assignment is saved to the database through the back end.</li>
+            <li><strong>View/modify exercise:</strong> a form where instructors can edit the exercise code (and generate a
+            new answer key based on that code), change an exercise name, or change an exercise setting.</li>
+            <li><strong>View/modify assignment:</strong> a form where instructors can change an assignment's name, point value,
+              deadline, and/or included exercises.</li>
+            <li><strong>Design process:</strong> I sketched each page, reviewed the plans with Dr. Schreib, then built and
+                revised the interface. I tested the interface with user interviews and walkthroughs.</li>
+          </ul>
+        </section>
+
+        <!-- 4. WHAT I LEARNED / ACHIEVED -->
+        <section class="project-section">
+          <h2>Outcome &amp; Takeaways</h2>
+          <p>
+            I delivered a working instructor interface that lets instructors create exercises and view and modify 
+            assignments, so they no longer need the command line. The instructor interface is available upon request.
+            <br>
+            I learned how to design and develop an interface in a large, existing codebase. I also learned how to 
+            work in a team to develop software.
+          </p>
+        </section>
+
+        <!-- LINKS -->
+        <div class="project-links">
+          <a href="https://tools.owltest.org/memstep-gc/">Check out the student tool here!</a>
+          <a class="back" href="../index.html#portfolio">Back to portfolio</a>
+        </div>
+
+      </main>
     </div>
+    <script src="lightbox.js"></script>
   </body>
 </html>
+
